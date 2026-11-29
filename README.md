@@ -61,6 +61,21 @@ current:    Building the Ascend project series
   <a href="https://academy.claude.com/verify/74a03fa1630f1b817b67898315cf045e"><img src="https://img.shields.io/badge/Advanced%20MCP-62467F?style=for-the-badge" alt="Model Context Protocol: Advanced topics"></a>
 </p>
 
+### BlockHub Academy
+
+<p align="center">
+  <a href="https://blockhub.academy/certificates/BLKC-N7XR-GWQD-F63E"><img src="https://img.shields.io/badge/AI--Assisted%20Software%20Development%20and%20Testing-7A5320?style=for-the-badge" alt="AI-Assisted Software Development and Testing"></a>
+  <a href="https://blockhub.academy/certificates/BLKC-P4SC-BBXG-GTAU"><img src="https://img.shields.io/badge/Web%20Development%20using%20TypeScript-7A5320?style=for-the-badge" alt="Fundamentals of Web Development using TypeScript"></a>
+</p>
+
+### Cisco Networking Academy
+
+<p align="center">
+  <a href="https://www.netacad.com/recognitions/verify/ab2518a2-0e20-49f9-9708-db62a1131df7"><img src="https://img.shields.io/badge/Introduction%20to%20Cybersecurity-7A2E3A?style=for-the-badge" alt="Introduction to Cybersecurity"></a>
+  <a href="https://www.netacad.com/recognitions/verify/7fe1f4e3-7cfc-4ae7-9d46-1ff8406928e9"><img src="https://img.shields.io/badge/Cybersecurity%20Essentials-7A2E3A?style=for-the-badge" alt="Cybersecurity Essentials"></a>
+  <a href="https://cajucomportfolio.vercel.app/photos/certs/cisco-ccna-itn.jpg"><img src="https://img.shields.io/badge/CCNA%3A%20Introduction%20to%20Networks-7A2E3A?style=for-the-badge" alt="CCNA: Introduction to Networks"></a>
+</p>
+
 ### Courses
 
 <p align="center">
@@ -69,7 +84,6 @@ current:    Building the Ascend project series
   <a href="https://cajucomportfolio.vercel.app/photos/certs/databricks-ai-agents.jpg"><img src="https://img.shields.io/badge/AI%20Agent%20Fundamentals-235A8F?style=for-the-badge" alt="AI Agent Fundamentals"></a>
   <a href="https://www.kaggle.com/learn/certification/cyrillgerardcajucom/intro-to-deep-learning"><img src="https://img.shields.io/badge/Intro%20to%20Deep%20Learning-235A8F?style=for-the-badge" alt="Intro to Deep Learning"></a>
   <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=4f37ec58-fd34-45e3-92fb-649652efded7"><img src="https://img.shields.io/badge/MATLAB%20Onramp-235A8F?style=for-the-badge" alt="MATLAB Onramp"></a>
-  <a href="https://cajucomportfolio.vercel.app/photos/certs/cisco-ccna-itn.jpg"><img src="https://img.shields.io/badge/CCNA%3A%20Introduction%20to%20Networks-235A8F?style=for-the-badge" alt="CCNA: Introduction to Networks"></a>
   <a href="https://www.linkedin.com/learning/certificates/8eb3d916ea590ae8a1d07f910ac21602b64e59b5c914ddf699c899637890adc4"><img src="https://img.shields.io/badge/Android%20Development%20with%20Kotlin-235A8F?style=for-the-badge" alt="Android Development with Kotlin"></a>
   <a href="https://www.linkedin.com/learning/certificates/5bc8460a0b9d56e77d4fdc51f4e20cb016fb940a99df59edb9f2166f122a7395"><img src="https://img.shields.io/badge/Agile%20Software%20Development-235A8F?style=for-the-badge" alt="Agile Software Development"></a>
 </p>
