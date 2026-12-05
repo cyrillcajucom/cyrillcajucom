@@ -25,15 +25,38 @@ current:    Building the Ascend project series
   <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
   <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF" alt="C++">
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java">
+  <img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge" alt="C#">
+  <img src="https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=FFFFFF" alt="Kotlin">
+  <img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/MATLAB-111111?style=for-the-badge" alt="MATLAB">
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js">
   <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Prisma-111111?style=for-the-badge&logo=prisma&logoColor=FFFFFF" alt="Prisma">
   <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=FFFFFF" alt="SQLite">
-  <img src="https://img.shields.io/badge/MediaPipe-111111?style=for-the-badge&logo=mediapipe&logoColor=FFFFFF" alt="MediaPipe">
-  <img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=ultralytics&logoColor=FFFFFF" alt="YOLO">
+  <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=FFFFFF" alt="Supabase">
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker">
+  <img src="https://img.shields.io/badge/Inngest-111111?style=for-the-badge" alt="Inngest">
   <img src="https://img.shields.io/badge/n8n-111111?style=for-the-badge&logo=n8n&logoColor=FFFFFF" alt="n8n">
   <img src="https://img.shields.io/badge/Gemini-111111?style=for-the-badge&logo=googlegemini&logoColor=FFFFFF" alt="Gemini">
+  <img src="https://img.shields.io/badge/OpenAI_API-111111?style=for-the-badge" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP">
+  <img src="https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=FFFFFF" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=FFFFFF" alt="OpenCV">
+  <img src="https://img.shields.io/badge/MediaPipe-111111?style=for-the-badge&logo=mediapipe&logoColor=FFFFFF" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=ultralytics&logoColor=FFFFFF" alt="YOLO">
+  <img src="https://img.shields.io/badge/dlib-111111?style=for-the-badge" alt="dlib">
   <img src="https://img.shields.io/badge/Raspberry_Pi-111111?style=for-the-badge&logo=raspberrypi&logoColor=FFFFFF" alt="Raspberry Pi">
   <img src="https://img.shields.io/badge/Arduino-111111?style=for-the-badge&logo=arduino&logoColor=FFFFFF" alt="Arduino">
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git">
+  <img src="https://img.shields.io/badge/Vitest-111111?style=for-the-badge&logo=vitest&logoColor=FFFFFF" alt="Vitest">
+  <img src="https://img.shields.io/badge/Playwright-111111?style=for-the-badge" alt="Playwright">
+  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=FFFFFF" alt="Android">
 </p>
 
 ## Certifications
